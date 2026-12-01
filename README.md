@@ -27,4 +27,4 @@ npx devos-os ask . "where does auth live?"
 - **[Next Event Production portfolio](https://next-event-portfolio-deploy.vercel.app/)** — portfolio gallery for a Cairo marketing agency
 - **[THINK Agency](https://github.com/fahmy404/think)** — exhibitions agency site & portfolio
 
-📫 fahmy@orvian.agency
+📫 fahmymohsen777@gmail.com
